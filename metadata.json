@@ -1,0 +1,5 @@
+{
+  "name": "Site Extractor",
+  "description": "Extract text as markdown and images as a ZIP file from any URL.",
+  "requestFramePermissions": []
+}
